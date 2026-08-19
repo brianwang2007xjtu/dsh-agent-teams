@@ -1,0 +1,6 @@
+# Local dependencies (never publish).
+node_modules/
+
+# Editor / OS noise
+.DS_Store
+*.log
